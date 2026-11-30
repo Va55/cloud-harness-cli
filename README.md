@@ -1,14 +1,14 @@
 # Cloud Harness CLI
 
+<p>
+  <img alt="python 3.11+" src="https://img.shields.io/badge/python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="tests" src="https://img.shields.io/badge/tests-416%20passing-2ea44f?style=flat-square">
+  <img alt="license" src="https://img.shields.io/badge/license-Apache_2.0-blue?style=flat-square">
+</p>
+
 Multi-account, multi-region AWS read and audit surface for a single
 operator. Written in Python/boto3. **One capability set, two
 interfaces** — a CLI you drive, and an MCP server your assistant drives.
-
-<p>
-  <img alt="python 3.11+" src="https://img.shields.io/badge/python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="tests" src="https://img.shields.io/badge/tests-393%20passing-2ea44f?style=flat-square">
-  <img alt="license" src="https://img.shields.io/badge/license-Apache_2.0-blue?style=flat-square">
-</p>
 
 **Status.** Phase 1 + 2 complete and exercised against live AWS. Read
 by default; write access is limited to a small set of safe operations,
