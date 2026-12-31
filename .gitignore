@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+.venv/
+venv/
+env/
+
+# Cloud Harness CLI — local state (NEVER commit: holds live account IDs,
+# resource inventory and the audit trail)
+.harness
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+inventory.db
+audit.db
+
+# tool caches (contain absolute paths + source snippets)
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Secrets (never commit)
+.env
+*.pem
+*.key
+credentials.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Moto fixtures
+tests/fixtures/moto_responses/*.json
+!tests/fixtures/moto_responses/.gitkeep
+
+# Logs
+*.log
+
+# IAM state snapshots written by scripts/apply-*.py (never commit)
+infra/policies/backup/
+
+# Private overlay — never commit (kept outside the repo)
+PROJECT_LOG.md
+infra/
+docs/notes/
+docs/production-rollout-plan.md
+scripts/publish-to-git.sh
+*.secret
+ROOT_CONSOLE.note
